@@ -12,7 +12,7 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "Hi, I'm Arav Jain, an MBA-Tech student at NMIMS with a passion for software development, artificial intelligence, and building impactful digital solutions. \nI enjoy solving complex problems through technology and have experience developing full-stack web applications, AI-driven projects, and data-focused solutions.\n With a strong learning mindset and a commitment to continuous growth, I strive to create products that combine technical excellence with real-world value.\nCurrently, I am seeking internships and collaborative opportunities where I can contribute, learn from industry experts, and make a meaningful impact through innovation and technology."
+        description: "I'm a MBATECH student with a strong interest in Artificial Intelligence, Machine Learning, Data Analytics, and Full-Stack Development. I enjoy building intelligent applications, developing predictive solutions, and transforming complex data into meaningful insights. \nWith hands-on experience in Python, React.js, JavaScript, and modern AI technologies, I focus on creating innovative, scalable, and user-centric solutions that solve real-world problems."
     },
     experiences: [
         {
@@ -80,8 +80,45 @@ export const config = {
     "GitHub"
   ]        
         },
-
+    {
+    position: "Junior Machine Learning Data Analyst Intern",
+    company: "NSDC International Limited",
+    period: "Oct 2026 - Nov 2026",
+    location: "Vadodara, Gujarat",
+    description: "Worked as a Junior Machine Learning Data Analyst Intern, focusing on agricultural data analytics and machine learning-based crop-yield forecasting. Contributed to collecting, cleaning, preprocessing, and analyzing agricultural datasets to identify meaningful patterns and trends. Applied machine learning algorithms including Linear Regression, Decision Trees, and Random Forest to develop predictive models, evaluate performance, and generate data-driven insights for agricultural forecasting and decision-making.",
+    responsibilities: [
+        "Collected, cleaned, and preprocessed agricultural datasets to ensure data quality and consistency.",
+        "Performed exploratory data analysis (EDA) to identify patterns, correlations, and trends in agricultural data.",
+        "Developed interactive data visualizations to communicate agricultural insights and analytical findings.",
+        "Applied Linear Regression algorithms for crop-yield prediction and predictive analysis.",
+        "Implemented Decision Tree models to analyze agricultural parameters and identify key factors influencing crop production.",
+        "Utilized Random Forest algorithms to improve prediction accuracy and analyze complex agricultural datasets.",
+        "Developed and evaluated machine learning models for crop-yield forecasting and agricultural trend analysis.",
+        "Performed feature analysis and data transformation to improve model performance and prediction reliability.",
+        "Evaluated machine learning models using appropriate performance metrics and optimization techniques.",
+        "Generated data-driven insights to support agricultural planning, forecasting, and informed decision-making."
     ],
+    technologies: [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "Scikit-learn",
+        "Machine Learning",
+        "Linear Regression",
+        "Decision Trees",
+        "Random Forest",
+        "Exploratory Data Analysis (EDA)",
+        "Data Cleaning",
+        "Data Preprocessing",
+        "Data Visualization",
+        "Predictive Analytics",
+        "Crop-Yield Forecasting",
+        "Jupyter Notebook"
+    ]
+},
+        ],
     projects: [
   {
     id: 1,
@@ -95,20 +132,32 @@ export const config = {
     featured: true
   },
 
-  {
+   {
     id: 2,
+    title: "Disease Prediction and Medical Recommendation System",
+    category: "Machine Learning / Healthcare AI",
+    technologies: "Python, Flask, Scikit-learn, Random Forest Classifier, Pandas, NumPy, HTML5, CSS3, Bootstrap 5, Fuzzy Matching, Pickle, Machine Learning, Data Preprocessing",
+    image: "/images/disease-prediction.jpeg",
+    description: "An AI-powered healthcare web application that predicts potential diseases based on user-entered symptoms using a trained Random Forest machine learning model. Supports 41 diseases and 132 symptoms, featuring intelligent symptom spell correction through fuzzy matching and instant disease predictions. Provides comprehensive health recommendations, including disease descriptions, medication suggestions, dietary plans, exercise routines, and preventive precautions through an intuitive Flask-based web interface.",
+    github: "https://github.com/Aravj217/Disease-Prediction-Recommendation-System",
+    liveDemo: "https://disease-prediction-system-beta.vercel.app/",
+    featured: true
+},
+        
+  {
+    id: 3,
     title: "Shri Jain Stationery Mart",
     category: "E-Commerce Platform",
     technologies: "HTML, CSS, JavaScript, Node.js, MySQL, MongoDB, Google Sheets API, Webhooks, Email Automation",
     image: "/images/stationery-mart.avif",
     description: "A full-featured e-commerce platform built for a traditional stationery business, enabling online product browsing, cart management, secure checkout, order tracking, and automated email notifications. Integrated with Google Sheets and workflow automation to streamline order processing, enhance customer experience, and reduce manual administrative work.",
-    github: "https://github.com/Aravj217/Shri-Jain-E-Commerce",
-    liveDemo: "https://shri-jain-stationery-mart.onrender.com/",
+    github: "https://github.com/Aravj217/Shri-Jains-E-Commerce",
+    liveDemo: "https://shri-jains-e-commerce.vercel.app/",
     featured: false
   },
 
   {
-    id: 3,
+    id: 4,
     title: "RetailPulse",
     category: "AI / Retail Analytics Dashboard",
     technologies: "Python, Streamlit, Pandas, NumPy, Scikit-Learn, XGBoost, Prophet, Plotly, Machine Learning, Business Intelligence",
@@ -120,7 +169,7 @@ export const config = {
   },
 
   {
-    id: 4,
+    id: 5,
     title: "Vox Assist",
     category: "AI Automation",
     technologies: "AI Agents, Natural Language Processing, Workflow Automation, Webhooks, Google Sheets, Email Automation, API Integration",
@@ -132,7 +181,7 @@ export const config = {
   },
 
   {
-    id: 5,
+    id: 6,
     title: "NMIMS Leave Assist",
     category: "EdTech / Academic Management",
     technologies: "HTML, CSS, JavaScript, Node.js, MySQL, Authentication, RBAC, Web Application Development, Git, GitHub",
@@ -144,7 +193,7 @@ export const config = {
   },
 
   {
-    id: 6,
+    id: 7,
     title: "ORION AI",
     category: "AI / Virtual Assistant",
     technologies: "Python, Natural Language Processing (NLP), Speech Recognition, Text-to-Speech, AI Agents, Prompt Engineering, Machine Learning, React.js, Tailwind CSS, Git, GitHub",
@@ -155,17 +204,6 @@ export const config = {
     featured: true
   },
 
-  {
-    id: 7,
-    title: "Traffic Accident Data Analysis",
-    category: "Data Science",
-    technologies: "Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Folium, GeoPandas",
-    image: "/images/traffic-accident-analysis.jpg",
-    description: "A data-driven road safety analytics project that explores accident trends, identifies high-risk locations, and analyzes factors influencing traffic incidents. Leveraging advanced data visualization and exploratory analysis techniques, the project transforms complex transportation data into meaningful insights that can support safer urban planning and traffic management strategies.",
-    github: "https://github.com/Aravj217/traffic-accident-analysis",
-    liveDemo: "https://traffic-accident-analysis.streamlit.app",
-    featured: false
-  },
     
     ],
     contact: {
@@ -198,5 +236,3 @@ export const config = {
 }
     }
 };
-
-
